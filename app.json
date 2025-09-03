@@ -1,0 +1,77 @@
+{
+  "expo": {
+    "name": "SmanApp - Gestão de OS",
+    "slug": "smanapp2025-1lnj5ygndbos02rzbdtsd",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/smansplash.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.smandev.smanapp2025",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Este app precisa acessar o microfone para gravar áudio das ordens de serviço.",
+        "NSCameraUsageDescription": "Este app precisa acessar a câmera para tirar fotos das ordens de serviço.",
+        "NSPhotoLibraryUsageDescription": "Este app precisa acessar sua galeria para selecionar imagens das ordens de serviço."
+      }
+    },
+    "android": {
+      "package": "com.smandev.smanapp2025",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O aplicativo precisa acessar suas fotos para selecionar imagens.",
+          "cameraPermission": "O aplicativo precisa acessar sua câmera para tirar fotos."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Este app precisa acessar o microfone para gravar áudio das ordens de serviço."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "0b6b5556-fcde-4d8b-863f-40edf496a10e"
+      }
+    },
+    "owner": "smandev",
+    "newArchEnabled": true
+  }
+}

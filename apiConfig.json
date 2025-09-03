@@ -1,0 +1,46 @@
+{
+  "baseURL": "http://194.238.29.221:6789",
+  "endpoints": {
+    "auth": {
+      "login": "/auth/login",
+      "register": "/auth/register",
+      "refreshToken": "/auth/refresh-token"
+    },
+    "ordens": {
+      "listar": "/ordens",
+      "criar": "/ordens",
+      "buscarPorId": "/ordens/{id}",
+      "atualizar": "/ordens/{id}",
+      "deletar": "/ordens/{id}",
+      "buscarPorStatus": "/ordens/status/{status}",
+      "buscarPorCliente": "/ordens/cliente/{clienteId}"
+    },
+    "clientes": {
+      "listar": "/clientes",
+      "criar": "/clientes",
+      "buscarPorId": "/clientes/{id}",
+      "atualizar": "/clientes/{id}",
+      "deletar": "/clientes/{id}",
+      "buscarPorNome": "/clientes/nome/{nome}"
+    },
+    "servicos": {
+      "listar": "/servicos",
+      "criar": "/servicos",
+      "buscarPorId": "/servicos/{id}",
+      "atualizar": "/servicos/{id}",
+      "deletar": "/servicos/{id}"
+    },
+    "tecnicos": {
+      "listar": "/tecnicos",
+      "criar": "/tecnicos",
+      "buscarPorId": "/tecnicos/{id}",
+      "atualizar": "/tecnicos/{id}",
+      "deletar": "/tecnicos/{id}",
+      "buscarPorEspecialidade": "/tecnicos/especialidade/{especialidade}"
+    }
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Accept": "application/json"
+  }
+} 
